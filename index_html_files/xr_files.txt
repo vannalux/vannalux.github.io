@@ -166,7 +166,7 @@ index_html_files/567.webp
 index_html_files/568.webp
 index_html_files/569.webp
 index_html_files/577.webp
-index_html_files/587@2x.webp
+index_html_files/607@2x.webp
 index_html_files/532@2x.webp
 index_html_files/533@2x.webp
 index_html_files/534@2x.webp
@@ -219,7 +219,7 @@ index_html_files/51@2x.webp
 index_html_files/52@2x.webp
 index_html_files/53@2x.webp
 index_html_files/54@2x.webp
-index_html_files/589@2x.webp
+index_html_files/609@2x.webp
 index_html_files/549@2x.webp
 index_html_files/550@2x.webp
 index_html_files/551@2x.webp
@@ -262,7 +262,7 @@ index_html_files/95@2x.webp
 index_html_files/96@2x.webp
 index_html_files/97@2x.webp
 index_html_files/98@2x.webp
-index_html_files/595@2x.webp
+index_html_files/615@2x.webp
 index_html_files/104@2x.webp
 index_html_files/105@2x.webp
 index_html_files/106@2x.webp
@@ -276,7 +276,7 @@ index_html_files/113@2x.webp
 index_html_files/114@2x.webp
 index_html_files/115@2x.webp
 index_html_files/331@2x.webp
-index_html_files/596@2x.webp
+index_html_files/616@2x.webp
 index_html_files/343@2x.webp
 index_html_files/236@2x.webp
 index_html_files/344@2x.webp
@@ -286,7 +286,7 @@ index_html_files/131@2x.webp
 index_html_files/334@2x.webp
 index_html_files/136@2x.webp
 index_html_files/137@2x.webp
-index_html_files/597@2x.webp
+index_html_files/617@2x.webp
 index_html_files/577@2x.webp
 index_html_files/139@2x.webp
 index_html_files/140@2x.webp
@@ -302,7 +302,7 @@ index_html_files/149@2x.webp
 index_html_files/150@2x.webp
 index_html_files/151@2x.webp
 index_html_files/152@2x.webp
-index_html_files/598@2x.webp
+index_html_files/618@2x.webp
 index_html_files/154@2x.webp
 index_html_files/155@2x.webp
 index_html_files/156@2x.webp
@@ -310,24 +310,24 @@ index_html_files/157@2x.webp
 index_html_files/158@2x.webp
 index_html_files/159@2x.webp
 index_html_files/160@2x.webp
-index_html_files/599@2x.webp
+index_html_files/619@2x.webp
 index_html_files/162@2x.webp
 index_html_files/163@2x.webp
 index_html_files/164@2x.webp
 index_html_files/165@2x.webp
 index_html_files/166@2x.webp
 index_html_files/167@2x.webp
-index_html_files/600@2x.webp
+index_html_files/620@2x.webp
 index_html_files/169@2x.webp
 index_html_files/170@2x.webp
 index_html_files/171@2x.webp
 index_html_files/172@2x.webp
 index_html_files/173@2x.webp
-index_html_files/603@2x.webp
+index_html_files/623@2x.webp
 index_html_files/177@2x.webp
 index_html_files/178@2x.webp
-index_html_files/606@2x.webp
-index_html_files/favicon.webp
+index_html_files/626@2x.webp
+index_html_files/favicon 1.ico
 index_html_files/xara_font_1.woff
 index_html_files/xara_font_2.woff
 index_html_files/xara_font_3.woff

@@ -1,12 +1,12 @@
-@font-face {font-family: 'Lato';font-weight:normal;font-style:normal;src: url("xara_font_1.woff?578") format("woff"), local('Lato');}
-@font-face {font-family: 'xr8_Lato1';font-weight:bold;font-style:normal;src: url("xara_font_2.woff?578") format("woff"), local('xr8_Lato1');}
-@font-face {font-family: 'xr8_Lato1';font-weight:bold;font-style:normal;src: url("xara_font_3.woff?578") format("woff"), local('xr8_Lato1');}
-@font-face {font-family: 'Libre Baskerville';font-weight:normal;font-style:normal;src: url("xara_font_4.woff?578") format("woff"), local('Libre Baskerville');}
-@font-face {font-family: 'xr5_Libre Baskerville1';font-weight:bold;font-style:normal;src: url("xara_font_5.woff?578") format("woff"), local('xr5_Libre Baskerville1');}
-@font-face {font-family: 'xr5_Libre Baskerville1';font-weight:bold;font-style:normal;src: url("xara_font_6.woff?578") format("woff"), local('xr5_Libre Baskerville1');}
-@font-face {font-family: 'Lato Black';font-weight:900;font-style:normal;src: url("xara_font_7.woff?578") format("woff"), local('Lato Black');}
-@font-face {font-family: 'FontAwesome';font-weight:normal;font-style:normal;src: url("xara_font_8.woff?578") format("woff"), local('FontAwesome');}
-@font-face {font-family: 'Open Sans';font-weight:normal;font-style:normal;src: url("xara_font_9.woff?578") format("woff"), local('Open Sans');}
-@font-face {font-family: 'xr7_Open Sans1';font-weight:bold;font-style:normal;src: url("xara_font_10.woff?578") format("woff"), local('xr7_Open Sans1');}
-@font-face {font-family: 'xr7_Open Sans1';font-weight:bold;font-style:normal;src: url("xara_font_11.woff?578") format("woff"), local('xr7_Open Sans1');}
-@font-face {font-family: 'Material Icons';font-weight:normal;font-style:normal;src: url("xara_font_12.woff?578") format("woff"), local('Material Icons');}
+@font-face {font-family: 'Lato';font-weight:normal;font-style:normal;src: url("xara_font_1.woff?587") format("woff"), local('Lato');}
+@font-face {font-family: 'xr8_Lato1';font-weight:bold;font-style:normal;src: url("xara_font_2.woff?587") format("woff"), local('xr8_Lato1');}
+@font-face {font-family: 'xr8_Lato1';font-weight:bold;font-style:normal;src: url("xara_font_3.woff?587") format("woff"), local('xr8_Lato1');}
+@font-face {font-family: 'Libre Baskerville';font-weight:normal;font-style:normal;src: url("xara_font_4.woff?587") format("woff"), local('Libre Baskerville');}
+@font-face {font-family: 'xr5_Libre Baskerville1';font-weight:bold;font-style:normal;src: url("xara_font_5.woff?587") format("woff"), local('xr5_Libre Baskerville1');}
+@font-face {font-family: 'xr5_Libre Baskerville1';font-weight:bold;font-style:normal;src: url("xara_font_6.woff?587") format("woff"), local('xr5_Libre Baskerville1');}
+@font-face {font-family: 'Lato Black';font-weight:900;font-style:normal;src: url("xara_font_7.woff?587") format("woff"), local('Lato Black');}
+@font-face {font-family: 'FontAwesome';font-weight:normal;font-style:normal;src: url("xara_font_8.woff?587") format("woff"), local('FontAwesome');}
+@font-face {font-family: 'Open Sans';font-weight:normal;font-style:normal;src: url("xara_font_9.woff?587") format("woff"), local('Open Sans');}
+@font-face {font-family: 'xr7_Open Sans1';font-weight:bold;font-style:normal;src: url("xara_font_10.woff?587") format("woff"), local('xr7_Open Sans1');}
+@font-face {font-family: 'xr7_Open Sans1';font-weight:bold;font-style:normal;src: url("xara_font_11.woff?587") format("woff"), local('xr7_Open Sans1');}
+@font-face {font-family: 'Material Icons';font-weight:normal;font-style:normal;src: url("xara_font_12.woff?587") format("woff"), local('Material Icons');}
